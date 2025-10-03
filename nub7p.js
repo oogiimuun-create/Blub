@@ -13,4 +13,6 @@ plus.addEventListener("click", () => {
   console.log(sum);
 });
 
+console.log();
+
 equals.addEventListener("click", () => {});
